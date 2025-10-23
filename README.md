@@ -1,0 +1,1 @@
+# resolve-pra-mim-mobile
